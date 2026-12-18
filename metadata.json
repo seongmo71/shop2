@@ -1,0 +1,6 @@
+{
+  "name": "멍득템샵 | Mung-Deuktem",
+  "description": "반려견 프리미엄 사료·간식 스토어 및 Firebase 인증·회원 포인트·주문 관리 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
